@@ -80,7 +80,9 @@ EduBridge AI is an innovative EdTech solution designed to bridge the learning ga
 
 1. **Clone the repository**
    ```bash
-   git clone https://github.com/manikanta314/EduBridgeAI
+   git clone https://github.com/manikantaoruganti/Thales-gen-tech-hackathon
+
+
    cd EduBridgeAI
    ```
 
