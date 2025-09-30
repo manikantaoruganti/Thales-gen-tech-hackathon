@@ -83,7 +83,7 @@ EduBridge AI is an innovative EdTech solution designed to bridge the learning ga
    git clone https://github.com/manikantaoruganti/Thales-gen-tech-hackathon
 
 
-   cd EduBridgeAI
+   cd Thales-gen-tech-hackathon
    ```
 
 2. **Install dependencies**
