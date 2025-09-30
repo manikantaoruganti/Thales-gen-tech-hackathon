@@ -220,7 +220,7 @@ This is a prototype demonstration. For the full production implementation:
 ## 📞 Contact
 
 For questions about this EdTech prototype:
-- GitHub: [manikanta314](https://github.com/manikanta314)
+- GitHub: [manikantaoruganti](https://github.com/manikantaoruganti)
 - Project: EduBridge AI - Making quality education accessible across India
 
 ---
